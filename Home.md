@@ -1,0 +1,1 @@
+Sensor Six lets you manage ideas. Engage your key stakeholders in estimating cost, rating ideas or suggested features and prioritising what is most important. Allocate a budget to find out exactly what you should be building to get them most bang for the buck. Then create a roadmap that will guide your development teams and management on the progress of your product portfolio
